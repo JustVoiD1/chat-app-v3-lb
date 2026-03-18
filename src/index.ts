@@ -7,6 +7,7 @@ const servers = [
 
 let serverIndex = 0;
 let connectionCount = 0;
+// max number of join per server before toggling the server
 const MAX_FOR_TOGGLE = 1;
 
 const server = http.createServer();
